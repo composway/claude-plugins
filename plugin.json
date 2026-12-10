@@ -1,7 +1,7 @@
 {
 	"$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
 	"name": "composway",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Composway's search-data analytics and content tools, with skills that turn them into a triage-to-action workflow across Google Search Console and Bing Webmaster Tools.",
 	"author": {
 		"name": "Composway",

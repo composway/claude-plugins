@@ -3,7 +3,7 @@
 	"name": "composway",
 	"displayName": "Composway",
 	"description": "Composway's search-data analytics and content tools, with skills that turn them into a triage-to-action workflow across Google Search Console and Bing Webmaster Tools.",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"author": {
 		"name": "Composway",
 		"url": "https://composway.ai"
